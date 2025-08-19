@@ -1,0 +1,16 @@
+{
+  "name": "snyk-backstage-plugin-minimal-repro",
+  "version": "0.0.0",
+  "author": "MT Lewis <mtlewis@users.noreply.github.com>",
+  "license": "MIT",
+  "private": true,
+  "dependencies": {
+    "p-limit": "7.1.0",
+    "snyk-nodejs-lockfile-parser": "^1.58.14",
+    "yocto-queue": "^1.0.0"
+  },
+  "resolutions": {
+    "yocto-queue@npm:^1.0.0": "1.1.0"
+  },
+  "packageManager": "yarn@4.9.2"
+}
